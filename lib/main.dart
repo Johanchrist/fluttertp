@@ -4,6 +4,7 @@ import 'package:curved_labeled_navigation_bar/curved_navigation_bar_item.dart';
 import 'package:tp3/ProfilePage.dart';
 import 'package:tp3/chatPage.dart';
 import 'package:tp3/homePage.dart';
+import 'package:tp3/login.dart';
 import 'package:tp3/searchPage.dart';
 
 void main() {
@@ -19,7 +20,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.purple),
       ),
-      home: const Home(),
+      home:LoginPage(),
     );
   }
 }
